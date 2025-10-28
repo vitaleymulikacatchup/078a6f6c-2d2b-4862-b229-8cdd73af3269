@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { Coffee, Menu, Award, Star, TrendingUp, Users, Mail } from "lucide-react";
 import { ThemeProvider } from "@/providers/ThemeProvider";
@@ -102,8 +102,6 @@ export default function Home() {
           ]}
           className="py-16"
           containerClassName="max-w-7xl mx-auto px-4"
-          titleClassName="text-3xl font-bold text-center"
-          descriptionClassName="text-foreground/70 text-center"
         />
       </div>
 
